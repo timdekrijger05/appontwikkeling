@@ -1,0 +1,6 @@
+.env
+.env.*
+!.env.example
+Labo5-backup/
+*.sql
+*.tar.gz
